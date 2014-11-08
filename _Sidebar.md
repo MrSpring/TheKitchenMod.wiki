@@ -1,7 +1,7 @@
 ### [Recipes](Recipes)
 
-### Blocks
+### Blocks:
 * [Cutting Board](Cutting Board)
 
-### Configs
+### Configs:
 * [Knife Config](Knife Config)
