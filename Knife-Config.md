@@ -1,4 +1,5 @@
-Example file: <http://mrspring.dk/tkm/config/Knife.json>
+Example file: <http://mrspring.dk/tkm/config/Knife.json>  
+The config file is located at: ".minecraft\config\TheKitchenMod\Knife.json"
 
 # **knife_recipe**
 The "knife_recipe" variable is a simple way of changing the Knife recipe if it is conflicting with other recipes.  
