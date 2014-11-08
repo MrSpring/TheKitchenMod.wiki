@@ -9,6 +9,7 @@ The Kitchen Mod adds a few new items to the game, and some of the have some pret
 * [Oven](#oven)
 * [Plate](#plate)
 * [Frying Pan](#frying-pan)
+* [Jam Jar](#jam-jar)
 
 ### **Cutting Board**
 ![Cutting Board](http://mrspring.dk/tkm/recipes/board.png)
@@ -52,3 +53,8 @@ See [Knife Config](Knife Config)
 
 ### **Frying Pan**
 ![Frying Pan](http://mrspring.dk/tkm/recipes/pan.png)
+
+
+
+### ** Jam Jar**
+![Jam Jar](http://mrspring.dk/tkm/recipes/jar.png)
