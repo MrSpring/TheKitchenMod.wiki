@@ -18,7 +18,7 @@ The Kitchen Mod adds a few new items to the game, and some of the have some pret
 ![Knife](http://mrspring.dk/tkm/recipes/knife.png)
 
 The Knife's recipe can be changed in the config to prevent incompatibility with other mods!
-See [Config](https://github.com/MrSpring/ModJam4/wiki/Config)
+See [Knife Config](Knife Config)
 
 ### **Cheese**
 ![Cheese](http://mrspring.dk/tkm/recipes/cheese.png)
