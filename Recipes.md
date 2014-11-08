@@ -56,5 +56,5 @@ See [Knife Config](Knife Config)
 
 
 
-### ** Jam Jar **
+### **Jam Jar**
 ![Jam Jar](http://mrspring.dk/tkm/recipes/jar.png)
