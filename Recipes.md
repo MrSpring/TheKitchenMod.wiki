@@ -17,9 +17,8 @@ Note: You can use all types of Wooden Slabs.
 
 
 ### **Knife**
-![Knife](http://mrspring.dk/tkm/recipes/knife.png)
-
-The Knife's recipe can be changed in the config to prevent incompatibility with other mods!
+![Knife](http://mrspring.dk/tkm/recipes/knife.png)  
+Note: The Knife's recipe can be changed in the config to prevent incompatibility with other mods!
 See [Knife Config](Knife Config)
 
 ### **Cheese**
