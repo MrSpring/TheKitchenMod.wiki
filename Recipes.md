@@ -12,7 +12,8 @@ The Kitchen Mod adds a few new items to the game, and some of the have some pret
 * [Jam Jar](#jam-jar)
 
 ### **Cutting Board**
-![Cutting Board](http://mrspring.dk/tkm/recipes/board.png)
+![Cutting Board](http://mrspring.dk/tkm/recipes/board.png)  
+Note: You can use all types of Wooden Slabs.
 
 
 ### **Knife**
