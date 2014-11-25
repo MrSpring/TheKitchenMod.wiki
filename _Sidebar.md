@@ -4,5 +4,8 @@
 ### Blocks:
 * [Cutting Board](Cutting Board)
 
+### Items:
+* [Butter](Butter)
+
 ### Configs:
 * [Knife Config](Knife Config)
