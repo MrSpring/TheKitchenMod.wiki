@@ -23,12 +23,11 @@ See [Knife Config](Knife Config)
 For the uses of the Knife, see [Knife Recipes](Knife Recipes)  
 
 ### **Cheese**
-![Cheese](http://mrspring.dk/tkm/recipes/cheese.png)
-
+![Cheese](http://mrspring.dk/tkm/recipes/cheese.png)  
 
 
 ### **Mortar and Pestle**
-![Mortar and Pestle](http://mrspring.dk/tkm/recipes/mandp.png)
+![Mortar and Pestle](http://mrspring.dk/tkm/recipes/mandp.png)  
 The uses for the Mortar and Pestle is on the same page as [Knife Recipes](Knife Recipes)
 
 
