@@ -19,7 +19,8 @@ Note: You can use all types of Wooden Slabs.
 ### **Knife**
 ![Knife](http://mrspring.dk/tkm/recipes/knife.png)  
 Note: The Knife's recipe can be changed in the config to prevent incompatibility with other mods!
-See [Knife Config](Knife Config)
+See [Knife Config](Knife Config)  
+For the uses of the Knife, see [Knife Recipes](Knife Recipes)  
 
 ### **Cheese**
 ![Cheese](http://mrspring.dk/tkm/recipes/cheese.png)
@@ -28,7 +29,7 @@ See [Knife Config](Knife Config)
 
 ### **Mortar and Pestle**
 ![Mortar and Pestle](http://mrspring.dk/tkm/recipes/mandp.png)
-
+The uses for the Mortar and Pestle is on the same page as [Knife Recipes](Knife Recipes)
 
 
 ### **Mortar**
