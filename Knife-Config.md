@@ -1,4 +1,4 @@
-Example file: <http://mrspring.dk/tkm/config/Knife.json>  
+Example file: <http://mrspring.dk/mods/kitchen/config/Knife.json>  
 The config file is located at: ".minecraft\config\TheKitchenMod\Knife.json"
 
 # **knife_recipe**
