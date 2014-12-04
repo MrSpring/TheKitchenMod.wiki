@@ -28,5 +28,5 @@ When there is an 'I' it will require an Iron Ingot.
 When there is an 'S' it will require a Stick.  
 When there is a 'B' it will be seen as a blank space.  
 **NOTE:** This recipe will only be active when ["knife_recipe"](#knife_recipe) is set to '3' (Three).  
-The default looks like this:  
+The default custom recipe looks like this:  
 ![Knife Recipe Three](http://mrspring.dk/tkm/recipes/custom_default.png)
