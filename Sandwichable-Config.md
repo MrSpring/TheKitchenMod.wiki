@@ -1,4 +1,5 @@
 Example file: <http://mrspring.dk/mods/kitchen/config/Sandwichable.json>  
+The config file is located at: ".minecraft\config\TheKitchenMod\Sandwichable.json"  
   
 Using the Sandwichable config file, any item in the game can be used in a Sandwich. This config will always be controlled by the server.  
 Let's break it down, shall we.
