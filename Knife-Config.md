@@ -23,7 +23,7 @@ When it is set to '3' (Three) the mod will use the ["custom_knife_recipe"](#cust
 
 # **custom_knife_recipe**
 The custom Knife recipe let you change the recipe to whatever you want (As long as it's made of Sticks and Iron Ingots).  
-The variable consists of three lines, each representing a line in the Crafting Table.  
+The variable consists of three lines, each representing a vertical line in the Crafting Table.  
 When there is an 'I' it will require an Iron Ingot.  
 When there is an 'S' it will require a Stick.  
 When there is a 'B' it will be seen as a blank space.  
