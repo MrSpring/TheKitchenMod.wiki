@@ -29,7 +29,7 @@ heal_amount is integer (No decimal is allowed in an integer) the amount the item
 is_bread is a boolean (True of false) telling the mod if this item can be used at the top or the bottom of the Sandwich. The Slice of Bread and Toast both have this value set to true, and can therefore be used on the top and bottom of sandwiches.
 
 ### hide_information
-When the player hovers over sandwichable items in the inventory, they'll see the "Sandwichable" text below the item's name. If hide_information is set to true this will not happen. The text will be hidden. This is useful for secret items, or placeholder items.
+When the player hovers over sandwichable items in their inventory, they'll see the "Sandwichable" text below the item's name. If hide_information is set to true this will not happen. The text will be hidden. This is useful for secret items, or placeholder items.
 
 ### drop_item
 If drop_item is set to false, the item will not be given to the player when taken off the [Cutting Board](Cutting Board). Some items, however, like [Butter](Butter) have this variable overwritten in the code.
