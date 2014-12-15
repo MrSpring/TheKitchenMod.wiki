@@ -3,7 +3,7 @@
 
 ### Blocks:
 * [Cutting Board](Cutting Board)
-* [Oven](Oven]
+* [Oven](Oven)
 
 ### Items:
 * [Butter](Butter)
