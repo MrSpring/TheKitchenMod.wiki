@@ -37,10 +37,10 @@ As the input, the stack size dosn't really matter. The Oven will only take one i
 ### "metadata"
 The input dosn't care about metadata either.
 
-## "output"
+## `output`
 This is the result of cooking the Item.
 
-### "item_name"
+### `item_name`
 Same as input.
 
 ### "stack_size"
