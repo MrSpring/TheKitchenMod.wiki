@@ -10,13 +10,15 @@ The sandwichable_items is a list... Nothing much to it...
 ### Entrys are seperated with ','
 Each entry in the list is started with a '{' and closed with a '}' and seperated by a ','. The last entry in the list should however not have a ',' after it, since there is not another entry after it.  
 An entry looks like this:  
-`{`  
-`  "item_name": "kitchen:bread_slice",`  
-`  "heal_amount": 0,`  
-`  "is_bread": true,`  
-`  "hide_information": false,`  
-`  "drop_item": true`  
-`},`  
+```
+{ 
+  "item_name": "kitchen:bread_slice",
+  "heal_amount": 0,
+  "is_bread": true,
+  "hide_information": false,
+  "drop_item": true
+},
+```
 
 ### item_name
 The item_name is the name of the item. The /give command can come in handy here. By pressing tab when entering the item, the game will cycle through all the items in the game, including mod items.  
