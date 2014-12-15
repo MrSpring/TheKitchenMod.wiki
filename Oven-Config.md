@@ -1,4 +1,4 @@
-Example file: [http://mrspring.dk/mods/kitchen/config/Oven.json](http://mrspring.dk/mods/kitchen/config/Oven.json)
+Example file: [http://mrspring.dk/mods/kitchen/config/Oven.json](http://mrspring.dk/mods/kitchen/config/Oven.json)  
 The config file is located at: ".minecraft\config\TheKitchenMod\Oven.json"  
 
 The Oven Config allows any Item to be cooked in the [Oven](Oven). The config is controlled server-side.  
