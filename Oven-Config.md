@@ -7,7 +7,7 @@ The Oven Config allows any Item to be cooked in the [Oven](Oven). The config is 
 The first list in the config file is an example of how to use the real list. Changing anything in this list won't have any effect on the game.
 
 # `"custom_oven_recipes"`
-The second list is the important one. Entrys in this list start with a '{' and ends with a '}'. If there's more then one entry in the list, they must be seperated by a ','.  
+The second list is the important one. Entrys in this list start with a '{' and ends with a '}'. If there's more than one entry in the list, they must be seperated by a ','.  
 An entry looks like this:  
 ```
 {  
