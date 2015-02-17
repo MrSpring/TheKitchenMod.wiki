@@ -25,7 +25,7 @@ An entry looks like this:
 ```
 
 ## `"input"`
-`input` is the Item the Oven takes. input has three variables.
+`input` is the Item the Oven takes. `input` has three variables.
 
 ### `"item_name"`
 The `item_name` is the name of the item. The /give command can come in handy here. By pressing tab when entering the item, the game will cycle through all the items in the game, including mod items.  
