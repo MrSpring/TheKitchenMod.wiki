@@ -21,7 +21,7 @@ An entry looks like this:
   "stack_size": 1,  
   "metadata": 0  
  }  
-},
+}
 ```
 
 ## `"input"`
