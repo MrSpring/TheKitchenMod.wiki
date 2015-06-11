@@ -1,4 +1,4 @@
-The Kitchen Mod adds a few new items to the game, and some of the have some pretty silly recipes. Luckily, there's a full list of all of them, right here:
+The Kitchen Mod adds a few new items to the game, and some of them have some pretty silly recipes. Luckily, there's a full list of all of them, right here:
 
 * [Cutting Board](#cutting-board)
 * [Knife](#knife)
