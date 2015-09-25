@@ -4,7 +4,7 @@ The config file is located at: ".minecraft\config\TheKitchenMod\Sandwichable.jso
 Using the Sandwichable config file, any item in the game can be used in a Sandwich. This config will always be controlled by the server.  
 Let's break it down, shall we.
 
-# sandwichable_items
+# `sandwichable_items`
 The sandwichable_items is a list... Nothing much to it...
 
 ### Entrys are seperated with ','
